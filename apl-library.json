@@ -1,20 +1,21 @@
 {
- "name": "resemble_perth",
- "package": "resemble-perth",
- "version": "1.0.0",
- "title": "مكتبة resemble_perth للغة APL",
- "description": "مكتبة perth للغة APL. كلمات عربية للغة APL تلف حزمة perth.",
- "entry": "resemble_perth_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "resemble-perth"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "resemble_perth"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-resemble_perth"
+  "name": "resemble_perth",
+  "package": "resemble-perth",
+  "version": "1.0.0",
+  "title": "مكتبة resemble_perth للغة APL",
+  "description": "مكتبة perth للغة APL. كلمات عربية للغة APL تلف حزمة perth. Needs numpy (about 20 MB); its own metadata declares nothing.",
+  "entry": "resemble_perth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "resemble-perth",
+    "numpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "resemble_perth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-resemble_perth"
 }
