@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة resemble_perth للغة APL
 
 مكتبة perth للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `perth`.
